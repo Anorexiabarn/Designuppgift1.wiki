@@ -1,4 +1,5 @@
-Som stationär dator så tog jag Dell Precision 360 Tower - 14,999kr/st
+Som stationär dator så tog jag Dell Precision 5820 Tower (utan graffikkort) - 19,995 kr
+till stationära datorn tog jag PNY NVIDIA Quadro P4000 som grafikkort - 8,199 kr
 
 Som bärbar dator så tog jag Dell Precision Mobile Workstation 3530 - 10,556kr/st
 
