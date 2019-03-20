@@ -1,11 +1,10 @@
-Som stationär dator så tog jag Dell Precision 5820 Tower (utan graffikkort) - 19,995 kr
-till stationära datorn tog jag PNY NVIDIA Quadro P4000 som grafikkort - 8,199 kr
+Som stationär dator så tog jag ASUS ProArt PA90 - 29,999kr/st
 
-Som bärbar dator så tog jag Dell Precision Mobile Workstation 3530 - 10,556kr/st
+Som bärbar dator så tog jag ASUS TUF Gaming FX705GM - 15,199kr/st
 
-Till dockingsstationen så valde jag Dell Business Dock WD15 130W - 1,699kr/st
+Till dockingsstationen så valde jag ASUS Universal Dock - 842kr/st
 
-Till skärmarna så valde Dell UltraSharp U2718Q och varje person ska använda 2st - 5,999kr/st
+Till skärmarna så valde ASUS PB27UQ och varje person ska använda 2st - 5,999kr/st (11,998kr/2st)
 
 Ritplattorna dom ska använda är Wacom Intuos Pro Medium Paper Edition - 3,599kr/st
 
