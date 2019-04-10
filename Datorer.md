@@ -1,7 +1,7 @@
 ### De stationära datorer som ni ska använda är ASUS ProArt PA90.
 
 Jag valde ASUS ProArt PA90 eftersom den har de specificationer som de tyngre cad arbeten och programmen ni ska använda. Datorn har dubbelt så mycket ram som programen kräver och har en NVIDIA Quadro P4000 som processor som klarar av tyngre program enkelt och har nästan dubbla bandbredden som krävs för era program.
-
+**Pris - 599 980kr för 20st **
 
 ### De bärbara datorer som ni ska använda är ASUS TUF Gaming FX705GM.
 
